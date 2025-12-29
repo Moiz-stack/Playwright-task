@@ -1,16 +1,25 @@
 const { test: base } = require('@playwright/test');
 const { HomePage } = require('../pages/HomePage');
+const { DashboardPage } = require('../pages/DashboardPage');
+const user = require('../tests/login/users.json');
 
 exports.test = base.extend({
     homePage: async ({ page }, use) => {
-        // Set up the fixture
+        
         const homePage = new HomePage(page);
+        await homePage.open()
 
-        // Use the fixture value in the test
         await use(homePage);
 
-        // Clean up code could go here if needed
     },
+
+    dashboardPage: async ({ homePage, page }, use) => {
+    // 🔑 Login using homePage fixture
+    await homePage.login(user.validUser);
+
+    const dashboardPage = new DashboardPage(page);
+    await use(dashboardPage);
+  }
 });
 
 exports.expect = base.expect;
