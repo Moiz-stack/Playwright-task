@@ -8,7 +8,7 @@ test('User should be able to register successfully', async ({ homePage, page }) 
     await homePage.gotoRegistrationPage();
 
     // Verify that the registration page has loaded by checking the page title
-    await expect(page).toHaveTitle('ParaBank | Register for Free Online Account Access',{timeout:5000});
+    await expect(page).toHaveTitle('ParaBank | Register for Free Online Account Access');
 
     // Create an instance of RegistrationPage 
     const registration = new RegistrationPage(page);

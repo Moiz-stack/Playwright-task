@@ -8,13 +8,12 @@ exports.TransferFundsPage = class TransferFundsPage {
         this.fromAccountDropdown = page.locator('#fromAccountId');
         this.toAccountDropdown = page.locator('#toAccountId');
         this.transferButton = page.getByRole('button', { name: 'Transfer' });
-
     }
 
-    async fillTransferForm(amount, fromAccount, toAccount) {
+    async fillTransferForm(amount) {
         await this.transferAmountInput.fill(amount);
-        await this.fromAccountDropdown.selectOption(fromAccount);
-        await this.toAccountDropdown.selectOption(toAccount);
+        await this.fromAccountDropdown.selectOption({ index: 0 });
+        await this.toAccountDropdown.selectOption({ index: 1 });
     }
 
     async Transfer() {

@@ -1,15 +1,7 @@
 const { test, expect } = require('./base');
-const user = require('../tests/login/users.json');
-const { DashboardPage } = require('../pages/DashboardPage');
 const { TransferFundsPage } = require('../pages/TransferFundsPage');
 
-test('User login and transfer funds', async ({ homePage, page }) => {
-
-    // Login with valid user credentials
-    await homePage.login(user.validUser);
-
-    // Initialize Dashboard page object
-    const dashboardPage = new DashboardPage(page);
+test('User login and transfer funds', async ({ dashboardPage, page }) => {
 
     // Navigate to Transfer Funds page from dashboard
     await dashboardPage.gotoTransferFunds();
@@ -21,9 +13,13 @@ test('User login and transfer funds', async ({ homePage, page }) => {
     const transferFund = new TransferFundsPage(page);
 
     // Fill transfer amount and account details
-    await transferFund.fillTransferForm('100', '16674', '16785');
+    await transferFund.fillTransferForm('100');
 
     // Submit the transfer request
     await transferFund.Transfer();
+
+    // Verify that the transfer was completed successfully
+    await expect(page.locator('text=Transfer Complete!')).toBeVisible();
+
 
 });

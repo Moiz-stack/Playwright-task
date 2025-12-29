@@ -1,15 +1,7 @@
 const { test, expect } = require('./base');
-const user = require('../tests/login/users.json');
-const { DashboardPage } = require('../pages/DashboardPage');
 const { AccountPage } = require('../pages/accountPage');
 
-test('User login and create new account', async ({ homePage, page }) => {
-
-    // Login with valid user credentials
-    await homePage.login(user.validUser);
-
-    // Initialize Dashboard page object
-    const dashboardPage = new DashboardPage(page);
+test('User login and create new account', async ({ dashboardPage, page }) => {
 
     // Navigate to Open New Account page from dashboard
     await dashboardPage.gotoOpenNewAccount();
@@ -25,6 +17,9 @@ test('User login and create new account', async ({ homePage, page }) => {
 
     // Submit the new account form
     await newAccount.submit();
+
+    // Verify that the account was created successfully
+    await expect(page.locator('text=Congratulations, your account is now open.')).toBeVisible();
 
     // Capture the newly created account number
     const newAccountNumber = await newAccount.getNewAccountNumber();

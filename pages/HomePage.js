@@ -8,7 +8,7 @@ exports.HomePage = class HomePage {
         this.passwordInput = page.locator('input[name="password"]');
         this.loginButton = page.getByRole('button', { name: 'Log In' });
         this.registerLink = page.locator('a', { hasText: 'Register' });
-
+        
     }
 
     async open() {
@@ -24,5 +24,7 @@ exports.HomePage = class HomePage {
         await this.passwordInput.fill(user.password);
         await this.loginButton.click();
     }
+
+    
 
 };
