@@ -1,0 +1,15 @@
+{
+  "validUser": {
+    "firstName": "Ayesha",
+    "lastName": "Khan",
+    "address": "Street 12, Block A",
+    "city": "Lahore",
+    "state": "Punjab",
+    "zipCode": "54000",
+    "phoneNo": "112233",
+    "ssn": "123-45-6789",
+    "username": "ayesha12345",
+    "password": "Test@123",
+    "confirmPassword": "Test@123"
+  }
+}

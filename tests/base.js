@@ -3,8 +3,9 @@ const { HomePage } = require('../pages/HomePage');
 
 exports.test = base.extend({
     homePage: async ({ page }, use) => {
-        // Set up the fixture
+        
         const homePage = new HomePage(page);
+        await homePage.open()
 
         // Use the fixture value in the test
         await use(homePage);
