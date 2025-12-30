@@ -1,5 +1,4 @@
-
-const { expect } = require('@playwright/test');
+import { expect } from '@playwright/test';
 class RegistrationPage {
   constructor(page) {
     this.page = page;
@@ -49,5 +48,4 @@ class RegistrationPage {
     );
   }
 }
-
-module.exports = { RegistrationPage };
+export { RegistrationPage };

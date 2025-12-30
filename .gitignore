@@ -1,43 +1,45 @@
-
-# Playwright
-node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
-
-# Playwright
-node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
 # Node modules
 node_modules/
 
-# Playwright reports
+# Playwright caches and authentication
+playwright/.cache/
+playwright/.auth/
+
+# Playwright reports and test results
 playwright-report/
 test-results/
 
 # Logs
 *.log
 
-# Env files
+# Environment files
 .env
 
-# npm
+# npm lock file (optional if you want to track)
 package-lock.json
 
-# Mac/Windows system files
+# System files
 .DS_Store
 Thumbs.db
-echo "node_modules/
-playwright-report/
-test-results/
-*.log
-.env
-.DS_Store
-Thumbs.db
-package-lock.json" > .gitignore
+
+# Generated browser binaries (Playwright)
+playwright-core/
+
+# Playwright traces, screenshots, videos
+**/trace/
+**/*.webm
+**/*.zip
+**/*.png
+**/*.md
+
+# Editor folders (if using VSCode)
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*.old

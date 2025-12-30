@@ -6,8 +6,7 @@ class HomePage {
 
   // Navigate to ParaBank homepage
   async goto() {
-    await this.page.goto('https://parabank.parasoft.com/parabank/index.htm');
+    await this.page.goto('/');
   }
 }
-
-module.exports = { HomePage };
+export { HomePage };

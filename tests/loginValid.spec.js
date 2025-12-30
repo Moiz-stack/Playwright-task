@@ -1,7 +1,6 @@
-// tests/loginValid.spec.js
-const { test } = require('../tests/base'); // use the base.js fixture
-const { LoginPage } = require('../pages/LoginPage');
-const testData = require('../testData');
+import { test } from '../tests/base.js';
+import { LoginPage } from '../pages/LoginPage.js';
+import testData from '../testData.js';
 
 test('Valid login shows welcome message', async ({ page, homePage }) => {
   // Use fixture to navigate to homepage

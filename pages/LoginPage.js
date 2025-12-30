@@ -1,6 +1,4 @@
-// pages/LoginPage.js
-const { expect } = require('@playwright/test');
-
+import { expect } from '@playwright/test';
 class LoginPage {
   constructor(page) {
     this.page = page;
@@ -11,7 +9,8 @@ class LoginPage {
   }
 
   async goto() {
-    await this.page.goto('https://parabank.parasoft.com/parabank/index.htm');
+    await this.page.goto('/'); 
+
   }
 
   async login(username, password) {
@@ -25,5 +24,4 @@ class LoginPage {
     await expect(this.welcomeText).toContainText(`Welcome ${firstName} ${lastName}`);
   }
 }
-
-module.exports = { LoginPage };
+export { LoginPage };

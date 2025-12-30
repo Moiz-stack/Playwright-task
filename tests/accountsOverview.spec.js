@@ -11,6 +11,5 @@ test('Check transaction of 33 in account overview', async ({ page }) => {
   const accountsOverviewPage = new AccountsOverviewPage(page);
   await accountsOverviewPage.navigateToAccountsOverview();
   await accountsOverviewPage.openFirstAccount();
-
   await accountsOverviewPage.checkTransaction33();
 });

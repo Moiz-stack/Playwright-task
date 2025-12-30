@@ -1,8 +1,7 @@
-// fixtures/base.js
-const { test: base } = require('@playwright/test');
-const { HomePage } = require('../pages/HomePage');
+import { test as base, expect } from '@playwright/test';
+import { HomePage } from '../pages/HomePage.js';
 
-exports.test = base.extend({
+export const test = base.extend({
   homePage: async ({ page }, use) => {
     // Create HomePage instance
     const homePage = new HomePage(page);
@@ -11,5 +10,4 @@ exports.test = base.extend({
     await use(homePage);
   },
 });
-
-exports.expect = base.expect;
+export const { expect } = base;

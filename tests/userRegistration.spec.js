@@ -1,24 +1,12 @@
-
-const { test } = require('@playwright/test');
-const { RegistrationPage } = require('../pages/RegistrationPage');
-const testData = require('../testData');
+import { test } from '@playwright/test';
+import { RegistrationPage } from '../pages/RegistrationPage.js';
+import testData from '../testData.js';
 test('User Registration', async ({ page }) => {
-  await page.goto('https://parabank.parasoft.com/parabank/index.htm');
+  await page.goto('./');
   const registration = new RegistrationPage(page);  
   await registration.navigateToRegister();
+const data = testData.registrationData;
 
-  const data = {
-    firstName: 'misbah',
-    lastName: 'waseem',
-    address: '224 c block millitary account',
-    city: 'lahore',
-    state: 'lahore',
-    zipCode: '123',
-    phone: '03020438520',
-    ssn: '1122',
-    username: 'misbaah',
-    password: '1234'
-  };
 
   await registration.fillRegistrationForm(data);
   await registration.submitForm();
