@@ -7,7 +7,7 @@ module.exports = {
   registrationData: {
     firstName: 'misbah',
     lastName: 'waseem',
-    address: '224 c block millitary account',
+    address: '224 c block military account',
     city: 'lahore',
     state: 'lahore',
     zipCode: '123',

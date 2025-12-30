@@ -30,7 +30,9 @@ playwright-core/
 **/*.webm
 **/*.zip
 **/*.png
-**/*.md
+# Ignore only markdown files in test-results or report folders
+test-results/**/*.md
+playwright-report/**/*.md
 
 # Editor folders (if using VSCode)
 .vscode/
