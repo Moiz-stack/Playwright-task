@@ -1,8 +1,47 @@
-
-# Playwright
+# Node modules
 node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
+
+# Playwright caches and authentication
+playwright/.cache/
+playwright/.auth/
+
+# Playwright reports and test results
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# npm lock file (optional if you want to track)
+package-lock.json
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Generated browser binaries (Playwright)
+playwright-core/
+
+# Playwright traces, screenshots, videos
+**/trace/
+**/*.webm
+**/*.zip
+**/*.png
+# Ignore only markdown files in test-results or report folders
+test-results/**/*.md
+playwright-report/**/*.md
+
+# Editor folders (if using VSCode)
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*.old
