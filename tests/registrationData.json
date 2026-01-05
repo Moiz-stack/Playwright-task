@@ -1,0 +1,15 @@
+{
+  "validUser": {
+    "firstName": "Sara",
+    "lastName": "Ali",
+    "address": "Street 4, Block E1",
+    "city": "Lahore",
+    "state": "Punjab",
+    "zipCode": "54000",
+    "phoneNo": "12345",
+    "ssn": "123-45-6789",
+    "username": "misbahh",
+    "password": "1234",
+    "confirmPassword": "1234"
+  }
+}

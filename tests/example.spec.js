@@ -1,4 +1,4 @@
-const { test, expect } = require('./base');
+const { test } = require('../utils/base');
 
 test('should use Page Object Model via Fixture', async ({ homePage, page }) => {
     await homePage.goto();
